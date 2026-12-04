@@ -499,6 +499,7 @@ Pet/atlas QA gate: `validate_atlas.py` + `qa/review.json` must pass before packa
 
 ## Deep References (مرجعات vercel-labs المدمجة)
 - `references/create-remotion-geist/` — programmatic video with **Remotion** in the Geist design aesthetic (dark theme, spring animations, Geist typography). Use when asked to create videos, animations, or motion graphics that follow Vercel's visual style. See `references/create-remotion-geist/index.md`.
+- **3D/animated-web media** (transparent video, AI motion assets, 60fps page recording, product reels) lives in `$design-web` → its `3d-web/` reference package (see that skill's index) — routed there because it serves websites end to end.
 
 ---
 

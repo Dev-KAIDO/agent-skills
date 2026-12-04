@@ -1,6 +1,6 @@
 ---
 name: design-web
-description: Web design skill covering complete UI/UX for web — layout, typography, color, components, animation, accessibility, responsive design, modern design systems, landing pages, dashboards, forms, navigation, professional aesthetics, SEO (crawlability, metadata, structured data, Core Web Vitals), and web analytics (event taxonomy, conversions, consent). Use when building, reviewing, or redesigning any web interface.
+description: Web design skill covering complete UI/UX for web — layout, typography, color, components, animation, accessibility, responsive design, modern design systems, landing pages, dashboards, forms, navigation, professional aesthetics, SEO (crawlability, metadata, structured data, Core Web Vitals), web analytics (event taxonomy, conversions, consent), and 3D/animated web (three.js scenes, scroll films, exploded views, transparent video, 60fps recording). Use when building, reviewing, or redesigning any web interface, including 3D websites.
 ---
 
 # Web Design — Complete Skill
@@ -539,7 +539,36 @@ Load on demand from `references/seo-analytics/` (see its `index.md`):
 
 ---
 
-## 18. Verification Checklist (قائمة التحقق)
+## 18. 3D & Animated Web (الويب ثلاثي الأبعاد والمتحرك)
+
+Advanced motion tier: real-time three.js scenes, scroll films, and the media pipeline behind them. From `Moh4696/open-3d-skills` (MIT) — a 9-skill production line.
+
+### 18.1 The Pipeline
+```
+build (threejs-scene | exploded-view | scroll-film | cursor-rig)
+  → produce assets (motion-assets | alpha-cutout | render-reel)
+  → verify (site-check: 3 widths × Chromium+WebKit, frame time, draw calls, errors)
+  → record (frame-capture: virtual-clock 60fps MP4 + A/B comparison)
+  → ship
+```
+
+### 18.2 Non-Negotiable Rules
+- Run `site-check` **before** publishing or recording — blank WebGL canvases, Safari-only breakage, and horizontal overflow are silent killers
+- Always budget: quality tiers + frame-time budget (60fps = 16.7ms/frame); measure draw calls and triangles, not vibes
+- Respect `prefers-reduced-motion` on every scroll/3D section
+- Generate assets with a fixed style block + logged prompts (`motion-assets`) so the set can be rebuilt
+- Record with the virtual clock (`frame-capture`) — real-time screen capture stutters
+
+### 18.3 Deep References (مرجعات 3D الويب)
+Load on demand from `references/3d-web/` (see its `index.md`):
+- **Build:** `threejs-scene/` · `exploded-view/` · `scroll-film/` · `cursor-rig/`
+- **Produce:** `motion-assets/` · `alpha-cutout/` · `render-reel/` · `frame-capture/`
+- **Verify:** `site-check/`
+- Python deps: `references/3d-web/requirements.txt`
+
+---
+
+## 19. Verification Checklist (قائمة التحقق)
 
 Before delivering any web design:
 

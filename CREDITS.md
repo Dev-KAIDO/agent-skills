@@ -41,6 +41,17 @@
 
 ---
 
+## Moh4696/open-3d-skills (GitHub) — الويب ثلاثي الأبعاد والمتحرك
+
+| Source repository | Skills absorbed | Absorbed into | License |
+|---|---|---|---|
+| [`Moh4696/open-3d-skills`](https://github.com/Moh4696/open-3d-skills) | `threejs-scene`, `scroll-film`, `exploded-view`, `cursor-rig`, `site-check`, `alpha-cutout`, `frame-capture`, `render-reel`, `motion-assets` (9) | `design-web/references/3d-web/` (9 مجلدات + index + requirements.txt) | **MIT** |
+
+- إشعار الرخصة: `MIT License` — يُحفظ إشعار المؤلف كما هو داخل الملفات المدمجة.
+- مؤشر تقاطعي: `multimedia-content` يوجّه استعلامات إنتاج الوسائط (شفاف/تسجيل/أصول AI) إلى الحزمة نفسها.
+
+---
+
 ## مصادر محلية (محذوفة → مستعادة)
 
 المهارات الأصلية الـ178 التي دُمجت في الـ19 كانت موجودة في سلة المحذوفات على القرص، واستُعيدت منها المكتبات المشتركة والملفات الناقصة (الإصدار 3.1 من `CONSOLIDATION_PLAN.md`).

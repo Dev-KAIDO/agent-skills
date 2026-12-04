@@ -1,0 +1,3 @@
+interface:
+  display_name: "Render Reel"
+  short_description: "Fast 3D product reels that cut one model through render looks, timed to a reference"

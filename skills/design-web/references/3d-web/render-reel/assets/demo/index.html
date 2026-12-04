@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Motor, in process</title>
+  <script type="importmap">
+    { "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"
+    } }
+  </script>
+  <style>
+    :root { --mono: Menlo, "SF Mono", ui-monospace, monospace; }
+    html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+    #wrap { position: fixed; inset: 0; display: grid; place-items: center; }
+    /* fixed 4:5 stage, scaled to fit: the reel is composed for one frame size */
+    #stage { position: relative; width: 1080px; height: 1350px; flex: none; overflow: hidden; background: #000; transform-origin: center; }
+    #stage canvas { position: absolute; inset: 0; width: 1080px !important; height: 1350px !important; display: block; }
+    #hud { position: absolute; inset: 0; pointer-events: none; font-family: var(--mono); color: rgba(255,255,255,.92); }
+    #hud > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .look { display: none; }
+    #stage[data-look="coral"] .coral, #stage[data-look="mono"] .mono, #stage[data-look="wire"] .wire { display: block; }
+    .id { position: absolute; top: 74px; left: 0; right: 0; text-align: center; font-size: 15px; letter-spacing: .12em; }
+    .tag { position: absolute; font-size: 15px; padding: 4px 9px 3px; background: rgba(255,255,255,.94); color: #111; transform: translate(-100%, -50%); white-space: nowrap; }
+    .tag::after { content: ""; position: absolute; left: 100%; top: 50%; width: 46px; height: 1px; background: rgba(255,255,255,.8); }
+    .corner { position: absolute; top: 58px; left: 0; width: 16px; height: 16px; background: #fff; }
+    .topline { position: absolute; top: 64px; left: 0; right: 0; height: 1px; background: rgba(255,255,255,.55); }
+    .leftline { position: absolute; top: 64px; left: 4px; width: 1px; height: 360px; background: rgba(255,255,255,.55); }
+    .reticle { position: absolute; top: 84px; right: 70px; width: 30px; height: 30px; }
+    .pass { position: absolute; top: 96px; left: 30px; font-size: 12px; line-height: 1.6; color: rgba(255,255,255,.78); white-space: pre; }
+    .hex { position: absolute; right: 40px; bottom: 120px; font-size: 15px; letter-spacing: .06em; }
+    .big { position: absolute; right: 64px; top: 520px; font-size: 54px; letter-spacing: .32em; font-weight: 300; }
+    .sub { position: absolute; right: 64px; top: 596px; font-size: 16px; }
+    .code { position: absolute; left: 70px; top: 760px; font-size: 21px; line-height: 1.55; white-space: pre; text-shadow: 0 0 12px rgba(255,255,255,.35); }
+    .code .hot { color: #ff3b3b; text-shadow: 0 0 14px rgba(255,59,59,.7); font-weight: 400; }
+    .code .cur { display: inline-block; width: 11px; height: 21px; background: #fff; vertical-align: -3px; }
+    .foot { position: absolute; left: 44px; right: 44px; bottom: 34px; display: flex; justify-content: space-between; font-size: 13px; letter-spacing: .14em; color: rgba(255,255,255,.78); text-transform: uppercase; }
+    .foot b { font: 700 15px/1.3 "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: .2em; color: #fff; }
+  </style>
+</head>
+<body>
+<div id="wrap">
+  <div id="stage" data-look="coral">
+    <div id="hud">
+      <svg class="look coral" viewBox="0 0 1080 1350" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.4">
+        <circle cx="250" cy="930" r="610" /><circle cx="1010" cy="760" r="430" />
+        <path d="M0 1108 L1080 1062" /><path d="M0 92 L1080 92" /><path d="M820 0 L700 1350" />
+      </svg>
+      <svg class="look wire" viewBox="0 0 1080 1350" fill="none" stroke="rgba(255,255,255,.5)" stroke-width="1.3">
+        <circle cx="160" cy="980" r="700" /><circle cx="1180" cy="520" r="520" />
+        <path d="M0 160 L1080 140" /><path d="M0 1180 L1080 1150" />
+        <circle id="redarc" cx="640" cy="880" r="330" stroke="#ff3b3b" stroke-width="2.6" stroke-dasharray="700 2400" transform="rotate(-128 640 880)" />
+      </svg>
+      <div class="look coral wire id">1320000415072627</div>
+      <div class="look mono">
+        <div class="topline"></div><div class="leftline"></div><div class="corner"></div>
+        <svg class="reticle" viewBox="0 0 30 30" fill="none" stroke="#fff" stroke-width="1.4"><circle cx="15" cy="15" r="10" /><path d="M0 15H30M15 0V30" /></svg>
+        <div class="pass">PASS_03  MONO / SPOT
+KEY 5600K   FILL 0.40
+CAM 32mm    f/8   1/50
+motor_132m.mesh   finish: var</div>
+        <div class="tag" data-anchor="-0.05,0.34,0.05">ID_MTR-132M</div>
+        <div class="hex">MTR132M4P0075IP55IE3</div>
+      </div>
+      <div class="look wire">
+        <div class="big"></div>
+        <div class="sub">motor.predict(slip=0.027)</div>
+        <div class="code"></div>
+      </div>
+      <div class="foot"><div><b>INDUCTION MOTOR</b><br>frame 132 · 4 pole</div><div>render_reel demo</div></div>
+    </div>
+  </div>
+</div>
+<script type="module" src="./reel-demo.js"></script>
+</body>
+</html>
