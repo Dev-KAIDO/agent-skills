@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1360 660" width="100%" role="img" aria-labelledby="sc-title">
+  <title id="sc-title">Kaido Agent Skills: 19 Domains Constellation Map</title>
+  <defs>
+    <linearGradient id="scBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="50%" stop-color="#0a1020"/>
+      <stop offset="100%" stop-color="#060b14"/>
+    </linearGradient>
+    <radialGradient id="coreHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.38"/>
+      <stop offset="55%" stop-color="#6366f1" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#060911" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="coreGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#065f46"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+    <filter id="dotGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1360" height="660" rx="24" fill="url(#scBg)" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Subtle Radial Neural Mesh Circles -->
+  <circle cx="680" cy="315" r="245" fill="url(#coreHalo)"/>
+  <circle cx="680" cy="315" r="142" fill="none" stroke="#1e293b" stroke-width="1.2" stroke-dasharray="5 7">
+    <animateTransform attributeName="transform" type="rotate" from="0 680 315" to="360 680 315" dur="42s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="680" cy="315" r="176" fill="none" stroke="#0f766e" stroke-width="1" stroke-opacity="0.45" stroke-dasharray="10 10">
+    <animateTransform attributeName="transform" type="rotate" from="360 680 315" to="0 680 315" dur="55s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Header -->
+  <text x="680" y="42" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="1.2">THE 19-DOMAIN NEURAL CONSTELLATION</text>
+  <text x="680" y="65" text-anchor="middle" fill="#94a3b8" font-family="Consolas, monospace" font-size="13">6 Functional Clusters  ·  19 Callable $skills  ·  1,078 Reference Files  ·  2 Shared Governance Engines</text>
+
+  <!-- Animated Fiber Conduits From Center Hub (680, 315) -->
+  <path id="cTL" d="M 615 275 Q 520 185 430 165" fill="none" stroke="#06b6d4" stroke-width="2" stroke-opacity="0.6" stroke-dasharray="7 6">
+    <animate attributeName="stroke-dashoffset" values="26;0" dur="1.6s" repeatCount="indefinite"/>
+  </path>
+  <circle r="4" fill="#22d3ee" filter="url(#dotGlow)">
+    <animateMotion dur="2.2s" repeatCount="indefinite"><mpath href="#cTL"/></animateMotion>
+  </circle>
+
+  <path id="cML" d="M 596 315 L 430 315" fill="none" stroke="#6366f1" stroke-width="2" stroke-opacity="0.65" stroke-dasharray="7 6">
+    <animate attributeName="stroke-dashoffset" values="26;0" dur="1.4s" repeatCount="indefinite"/>
+  </path>
+  <circle r="4" fill="#818cf8" filter="url(#dotGlow)">
+    <animateMotion dur="2s" begin="0.3s" repeatCount="indefinite"><mpath href="#cML"/></animateMotion>
+  </circle>
+
+  <path id="cBL" d="M 615 358 Q 520 445 430 472" fill="none" stroke="#d946ef" stroke-width="2" stroke-opacity="0.6" stroke-dasharray="7 6">
+    <animate attributeName="stroke-dashoffset" values="26;0" dur="1.7s" repeatCount="indefinite"/>
+  </path>
+  <circle r="4" fill="#e879f9" filter="url(#dotGlow)">
+    <animateMotion dur="2.4s" begin="0.6s" repeatCount="indefinite"><mpath href="#cBL"/></animateMotion>
+  </circle>
+
+  <path id="cTR" d="M 745 275 Q 840 185 930 165" fill="none" stroke="#10b981" stroke-width="2" stroke-opacity="0.65" stroke-dasharray="7 6">
+    <animate attributeName="stroke-dashoffset" values="26;0" dur="1.5s" repeatCount="indefinite"/>
+  </path>
+  <circle r="4" fill="#34d399" filter="url(#dotGlow)">
+    <animateMotion dur="2.1s" begin="0.15s" repeatCount="indefinite"><mpath href="#cTR"/></animateMotion>
+  </circle>
+
+  <path id="cMR" d="M 764 315 L 930 315" fill="none" stroke="#f59e0b" stroke-width="2" stroke-opacity="0.65" stroke-dasharray="7 6">
+    <animate attributeName="stroke-dashoffset" values="26;0" dur="1.4s" repeatCount="indefinite"/>
+  </path>
+  <circle r="4" fill="#fbbf24" filter="url(#dotGlow)">
+    <animateMotion dur="1.9s" begin="0.5s" repeatCount="indefinite"><mpath href="#cMR"/></animateMotion>
+  </circle>
+
+  <path id="cBR" d="M 745 358 Q 840 445 930 472" fill="none" stroke="#3b82f6" stroke-width="2" stroke-opacity="0.65" stroke-dasharray="7 6">
+    <animate attributeName="stroke-dashoffset" values="26;0" dur="1.8s" repeatCount="indefinite"/>
+  </path>
+  <circle r="4" fill="#60a5fa" filter="url(#dotGlow)">
+    <animateMotion dur="2.3s" begin="0.8s" repeatCount="indefinite"><mpath href="#cBR"/></animateMotion>
+  </circle>
+
+  <!-- Central Routing Core -->
+  <g>
+    <circle cx="680" cy="315" r="88" fill="#060911" stroke="#10b981" stroke-width="2.2">
+      <animate attributeName="stroke-opacity" values="0.6;1;0.6" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="680" cy="315" r="76" fill="url(#coreGrad)" fill-opacity="0.85" stroke="#6366f1" stroke-width="1.2"/>
+    <text x="680" y="300" text-anchor="middle" fill="#ecfdf5" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="1.2">KAIDO</text>
+    <text x="680" y="323" text-anchor="middle" fill="#6ee7b7" font-family="Consolas, monospace" font-size="13" font-weight="700">ROUTER CORE</text>
+    <rect x="635" y="335" width="90" height="22" rx="11" fill="#022c22" stroke="#34d399" stroke-opacity="0.8"/>
+    <text x="680" y="350" text-anchor="middle" fill="#a7f3d0" font-family="Consolas, monospace" font-size="11.5" font-weight="700">19 SKILLS</text>
+  </g>
+
+  <!-- LEFT CLUSTER 1: DESIGN & 3D EXPERIENCE (4 skills) -->
+  <g>
+    <rect x="30" y="94" width="400" height="128" rx="16" fill="#0d1526" stroke="#0891b2" stroke-width="1.5"/>
+    <rect x="30" y="94" width="5" height="128" rx="2.5" fill="#22d3ee"/>
+    <text x="50" y="121" fill="#67e8f9" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="700">01 · DESIGN &amp; 3D EXPERIENCE (4)</text>
+    <text x="50" y="141" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">WebGL / 3D, responsive web, mobile UI, desktop &amp; Figma</text>
+    <rect x="50" y="156" width="174" height="24" rx="6" fill="#082f49" stroke="#0ea5e9" stroke-opacity="0.5"/><text x="137" y="172" text-anchor="middle" fill="#bae6fd" font-family="Consolas, monospace" font-size="11.5">$design-web</text>
+    <rect x="236" y="156" width="174" height="24" rx="6" fill="#082f49" stroke="#0ea5e9" stroke-opacity="0.5"/><text x="323" y="172" text-anchor="middle" fill="#bae6fd" font-family="Consolas, monospace" font-size="11.5">$design-mobile</text>
+    <rect x="50" y="186" width="174" height="24" rx="6" fill="#082f49" stroke="#0ea5e9" stroke-opacity="0.5"/><text x="137" y="202" text-anchor="middle" fill="#bae6fd" font-family="Consolas, monospace" font-size="11.5">$design-desktop</text>
+    <rect x="236" y="186" width="174" height="24" rx="6" fill="#082f49" stroke="#0ea5e9" stroke-opacity="0.5"/><text x="323" y="202" text-anchor="middle" fill="#bae6fd" font-family="Consolas, monospace" font-size="11.5">$design-figma</text>
+  </g>
+
+  <!-- LEFT CLUSTER 2: SYSTEMS, API & DATA (3 skills) -->
+  <g>
+    <rect x="30" y="244" width="400" height="128" rx="16" fill="#0d1526" stroke="#6366f1" stroke-width="1.5"/>
+    <rect x="30" y="244" width="5" height="128" rx="2.5" fill="#818cf8"/>
+    <text x="50" y="271" fill="#c7d2fe" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="700">02 · CORE SYSTEMS &amp; DATA (3)</text>
+    <text x="50" y="291" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">Clean architecture, APIs, LLMs, SQL tuning &amp; ETL</text>
+    <rect x="50" y="306" width="174" height="24" rx="6" fill="#1e1b4b" stroke="#6366f1" stroke-opacity="0.6"/><text x="137" y="322" text-anchor="middle" fill="#e0e7ff" font-family="Consolas, monospace" font-size="11.5">$code-engineering</text>
+    <rect x="236" y="306" width="174" height="24" rx="6" fill="#1e1b4b" stroke="#6366f1" stroke-opacity="0.6"/><text x="323" y="322" text-anchor="middle" fill="#e0e7ff" font-family="Consolas, monospace" font-size="11.2">$backend-comprehensive</text>
+    <rect x="50" y="336" width="360" height="24" rx="6" fill="#1e1b4b" stroke="#6366f1" stroke-opacity="0.6"/><text x="230" y="352" text-anchor="middle" fill="#e0e7ff" font-family="Consolas, monospace" font-size="11.5">$database-comprehensive</text>
+  </g>
+
+  <!-- LEFT CLUSTER 3: MOBILE & MULTIMEDIA (2 skills) -->
+  <g>
+    <rect x="30" y="394" width="400" height="128" rx="16" fill="#0d1526" stroke="#c026d3" stroke-width="1.5"/>
+    <rect x="30" y="394" width="5" height="128" rx="2.5" fill="#e879f9"/>
+    <text x="50" y="421" fill="#f5d0fe" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="700">03 · MOBILE &amp; CREATIVE MEDIA (2)</text>
+    <text x="50" y="441" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">Expo / React Native apps, generative art, GIF &amp; audio/video</text>
+    <rect x="50" y="456" width="360" height="24" rx="6" fill="#3b0764" stroke="#d946ef" stroke-opacity="0.55"/><text x="230" y="472" text-anchor="middle" fill="#fae8ff" font-family="Consolas, monospace" font-size="11.5">$mobile-development</text>
+    <rect x="50" y="486" width="360" height="24" rx="6" fill="#3b0764" stroke="#d946ef" stroke-opacity="0.55"/><text x="230" y="502" text-anchor="middle" fill="#fae8ff" font-family="Consolas, monospace" font-size="11.5">$multimedia-content</text>
+  </g>
+
+  <!-- RIGHT CLUSTER 4: DEFENSE, TESTING & REPAIR (3 skills) -->
+  <g>
+    <rect x="930" y="94" width="400" height="128" rx="16" fill="#0d1526" stroke="#10b981" stroke-width="1.5"/>
+    <rect x="1325" y="94" width="5" height="128" rx="2.5" fill="#34d399"/>
+    <text x="950" y="121" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="700">04 · QUALITY, SECURITY &amp; REPAIR (3)</text>
+    <text x="950" y="141" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">OWASP audits, AI pentests, E2E proofs &amp; root-cause fixes</text>
+    <rect x="950" y="156" width="174" height="24" rx="6" fill="#022c22" stroke="#10b981" stroke-opacity="0.65"/><text x="1037" y="172" text-anchor="middle" fill="#a7f3d0" font-family="Consolas, monospace" font-size="11.2">$security-comprehensive</text>
+    <rect x="1136" y="156" width="174" height="24" rx="6" fill="#022c22" stroke="#10b981" stroke-opacity="0.65"/><text x="1223" y="172" text-anchor="middle" fill="#a7f3d0" font-family="Consolas, monospace" font-size="11.2">$testing-comprehensive</text>
+    <rect x="950" y="186" width="360" height="24" rx="6" fill="#022c22" stroke="#10b981" stroke-opacity="0.65"/><text x="1130" y="202" text-anchor="middle" fill="#a7f3d0" font-family="Consolas, monospace" font-size="11.5">$repair-stability</text>
+  </g>
+
+  <!-- RIGHT CLUSTER 5: CLOUD, DEVOPS & INTEGRATIONS (3 skills) -->
+  <g>
+    <rect x="930" y="244" width="400" height="128" rx="16" fill="#0d1526" stroke="#f59e0b" stroke-width="1.5"/>
+    <rect x="1325" y="244" width="5" height="128" rx="2.5" fill="#fbbf24"/>
+    <text x="950" y="271" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="700">05 · CLOUD, CI/CD &amp; APIS (3)</text>
+    <text x="950" y="291" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">Infra pipelines, Vercel/Cloudflare, Slack/GitHub/Linear</text>
+    <rect x="950" y="306" width="174" height="24" rx="6" fill="#451a03" stroke="#f59e0b" stroke-opacity="0.6"/><text x="1037" y="322" text-anchor="middle" fill="#fef3c7" font-family="Consolas, monospace" font-size="11.2">$devops-comprehensive</text>
+    <rect x="1136" y="306" width="174" height="24" rx="6" fill="#451a03" stroke="#f59e0b" stroke-opacity="0.6"/><text x="1223" y="322" text-anchor="middle" fill="#fef3c7" font-family="Consolas, monospace" font-size="10.8">$deployment-comprehensive</text>
+    <rect x="950" y="336" width="360" height="24" rx="6" fill="#451a03" stroke="#f59e0b" stroke-opacity="0.6"/><text x="1130" y="352" text-anchor="middle" fill="#fef3c7" font-family="Consolas, monospace" font-size="11.5">$integrations</text>
+  </g>
+
+  <!-- RIGHT CLUSTER 6: WORKFLOWS, PM & GOVERNANCE (4 skills - taller stacked full-width or clean 2+2 rows) -->
+  <g>
+    <rect x="930" y="394" width="400" height="156" rx="16" fill="#0d1526" stroke="#3b82f6" stroke-width="1.5"/>
+    <rect x="1325" y="394" width="5" height="156" rx="2.5" fill="#60a5fa"/>
+    <text x="950" y="421" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="700">06 · ORCHESTRATION, PM &amp; DOCS (4)</text>
+    <text x="950" y="441" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">TDD workflows, sprint governance, bilingual docs &amp; ops</text>
+    <rect x="950" y="456" width="174" height="24" rx="6" fill="#172554" stroke="#3b82f6" stroke-opacity="0.6"/><text x="1037" y="472" text-anchor="middle" fill="#dbeafe" font-family="Consolas, monospace" font-size="11.5">$agent-workflows</text>
+    <rect x="1136" y="456" width="174" height="24" rx="6" fill="#172554" stroke="#3b82f6" stroke-opacity="0.6"/><text x="1223" y="472" text-anchor="middle" fill="#dbeafe" font-family="Consolas, monospace" font-size="11.5">$project-management</text>
+    <rect x="950" y="486" width="360" height="24" rx="6" fill="#172554" stroke="#3b82f6" stroke-opacity="0.6"/><text x="1130" y="502" text-anchor="middle" fill="#dbeafe" font-family="Consolas, monospace" font-size="11.5">$documentation-comprehensive</text>
+    <rect x="950" y="516" width="360" height="24" rx="6" fill="#172554" stroke="#3b82f6" stroke-opacity="0.6"/><text x="1130" y="532" text-anchor="middle" fill="#dbeafe" font-family="Consolas, monospace" font-size="11.5">$cityofaiagents-operations</text>
+  </g>
+
+  <!-- Bottom Shared Governance Strip -->
+  <rect x="30" y="572" width="1300" height="66" rx="14" fill="#090f1d" stroke="#1e293b"/>
+  <rect x="48" y="587" width="166" height="36" rx="8" fill="#064e3b" stroke="#10b981"/>
+  <text x="131" y="609" text-anchor="middle" fill="#ecfdf5" font-family="Consolas, monospace" font-size="12" font-weight="700">SHARED LIBRARIES</text>
+  <text x="234" y="602" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13" font-weight="700">_skill-governance   +   sdlc-system</text>
+  <text x="234" y="622" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">Single-source thresholds in CONSISTENCY.md · Exempt from standalone invocation via NON_SKILL_EXEMPT · Validated automatically on every push</text>
+</svg>

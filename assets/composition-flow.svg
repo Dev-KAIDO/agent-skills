@@ -1,1 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" role="img" aria-labelledby="title"><title id="title">Skill composition flow</title><rect width="1200" height="310" rx="20" fill="#fffbeb" stroke="#fcd34d" stroke-width="2"/><text x="55" y="45" fill="#78350f" font-family="Arial" font-size="21" font-weight="700">Example: build a production-ready web product</text><g font-family="Arial" text-anchor="middle"><rect x="50" y="105" width="175" height="78" rx="13" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="137" y="137" fill="#1e40af" font-size="15" font-weight="700">1 · DESIGN</text><text x="137" y="160" fill="#475569" font-size="12">design-web</text><path d="M235 144h55" stroke="#d97706" stroke-width="4"/><rect x="305" y="105" width="175" height="78" rx="13" fill="#e0e7ff" stroke="#4f46e5" stroke-width="2"/><text x="392" y="137" fill="#3730a3" font-size="15" font-weight="700">2 · BUILD</text><text x="392" y="160" fill="#475569" font-size="12">code-engineering</text><path d="M490 144h55" stroke="#d97706" stroke-width="4"/><rect x="560" y="105" width="175" height="78" rx="13" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/><text x="647" y="137" fill="#115e59" font-size="15" font-weight="700">3 · CONNECT</text><text x="647" y="160" fill="#475569" font-size="12">backend · database</text><path d="M745 144h55" stroke="#d97706" stroke-width="4"/><rect x="815" y="105" width="145" height="78" rx="13" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="887" y="137" fill="#166534" font-size="15" font-weight="700">4 · PROTECT</text><text x="887" y="160" fill="#475569" font-size="12">security</text><path d="M970 144h55" stroke="#d97706" stroke-width="4"/><rect x="1040" y="105" width="110" height="78" rx="13" fill="#fef3c7" stroke="#d97706" stroke-width="2"/><text x="1095" y="137" fill="#92400e" font-size="15" font-weight="700">5 · SHIP</text><text x="1095" y="160" fill="#475569" font-size="12">testing · deploy</text></g><text x="600" y="250" fill="#92400e" font-family="Arial" font-size="15" text-anchor="middle">Each skill owns one responsibility. The chain owns the outcome.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 370" width="100%" role="img" aria-labelledby="cf-title">
+  <title id="cf-title">Multi-Skill Composition Flows</title>
+  <defs>
+    <linearGradient id="cfBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060911"/>
+      <stop offset="100%" stop-color="#0b1120"/>
+    </linearGradient>
+    <filter id="cfGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="370" rx="20" fill="url(#cfBg)" stroke="#1e293b" stroke-width="1.5"/>
+
+  <text x="40" y="42" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700">LIVE SKILL COMPOSITION CHAINS</text>
+  <text x="40" y="64" fill="#94a3b8" font-family="Consolas, monospace" font-size="12.5">Each skill owns a distinct layer. The chain owns the shipped outcome.</text>
+
+  <!-- TRACK A: Production Web / 3D Product -->
+  <text x="40" y="102" fill="#67e8f9" font-family="Consolas, monospace" font-size="12.5" font-weight="700">PIPELINE A  //  IDEA -&gt; PRODUCTION WEB / 3D PRODUCT</text>
+  <line x1="120" y1="158" x2="1140" y2="158" stroke="#1e293b" stroke-width="3"/>
+  <path id="trackA" d="M 120 158 L 1140 158" fill="none" stroke="#22d3ee" stroke-width="2" stroke-dasharray="8 8">
+    <animate attributeName="stroke-dashoffset" values="32;0" dur="1.4s" repeatCount="indefinite"/>
+  </path>
+  <circle r="5" fill="#22d3ee" filter="url(#cfGlow)">
+    <animateMotion dur="3.4s" repeatCount="indefinite"><mpath href="#trackA"/></animateMotion>
+  </circle>
+
+  <g font-family="Consolas, monospace" text-anchor="middle">
+    <rect x="40" y="118" width="206" height="80" rx="12" fill="#0f172a" stroke="#22d3ee" stroke-width="1.5"/>
+    <text x="143" y="146" fill="#67e8f9" font-size="13" font-weight="700">1 · DESIGN</text>
+    <text x="143" y="170" fill="#e2e8f0" font-size="12">$design-web</text>
+    <text x="143" y="187" fill="#64748b" font-size="10.5">UI / 3D / CWV</text>
+
+    <rect x="288" y="118" width="206" height="80" rx="12" fill="#0f172a" stroke="#6366f1" stroke-width="1.5"/>
+    <text x="391" y="146" fill="#a5b4fc" font-size="13" font-weight="700">2 · ARCHITECT</text>
+    <text x="391" y="170" fill="#e2e8f0" font-size="12">$code-engineering</text>
+    <text x="391" y="187" fill="#64748b" font-size="10.5">React / Modularity</text>
+
+    <rect x="536" y="118" width="206" height="80" rx="12" fill="#0f172a" stroke="#8b5cf6" stroke-width="1.5"/>
+    <text x="639" y="146" fill="#d8b4fe" font-size="13" font-weight="700">3 · BACKEND + DB</text>
+    <text x="639" y="170" fill="#e2e8f0" font-size="11.5">$backend + $database</text>
+    <text x="639" y="187" fill="#64748b" font-size="10.5">p95 &lt; 200ms</text>
+
+    <rect x="784" y="118" width="206" height="80" rx="12" fill="#0f172a" stroke="#f59e0b" stroke-width="1.5"/>
+    <text x="887" y="146" fill="#fde68a" font-size="13" font-weight="700">4 · HARDEN</text>
+    <text x="887" y="170" fill="#e2e8f0" font-size="11.5">$security-comprehensive</text>
+    <text x="887" y="187" fill="#64748b" font-size="10.5">OWASP + Strix</text>
+
+    <rect x="1032" y="118" width="208" height="80" rx="12" fill="#022c22" stroke="#10b981" stroke-width="1.8"/>
+    <text x="1136" y="146" fill="#6ee7b7" font-size="13" font-weight="700">5 · PROVE &amp; SHIP</text>
+    <text x="1136" y="170" fill="#ecfdf5" font-size="11.5">$testing + $deployment</text>
+    <text x="1136" y="187" fill="#a7f3d0" font-size="10.5">Playwright + Rollback</text>
+  </g>
+
+  <!-- TRACK B: Root-Cause Incident Recovery -->
+  <text x="40" y="236" fill="#6ee7b7" font-family="Consolas, monospace" font-size="12.5" font-weight="700">PIPELINE B  //  OBSCURE BUG -&gt; ZERO-REGRESSION PATCH</text>
+  <line x1="120" y1="292" x2="1140" y2="292" stroke="#1e293b" stroke-width="3"/>
+  <path id="trackB" d="M 120 292 L 1140 292" fill="none" stroke="#10b981" stroke-width="2" stroke-dasharray="8 8">
+    <animate attributeName="stroke-dashoffset" values="32;0" dur="1.6s" repeatCount="indefinite"/>
+  </path>
+  <circle r="5" fill="#34d399" filter="url(#cfGlow)">
+    <animateMotion dur="3.8s" begin="1s" repeatCount="indefinite"><mpath href="#trackB"/></animateMotion>
+  </circle>
+
+  <g font-family="Consolas, monospace" text-anchor="middle">
+    <rect x="40" y="252" width="274" height="80" rx="12" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+    <text x="177" y="280" fill="#6ee7b7" font-size="13" font-weight="700">1 · REPRODUCE &amp; TRIAGE</text>
+    <text x="177" y="303" fill="#e2e8f0" font-size="12">$repair-stability</text>
+    <text x="177" y="320" fill="#64748b" font-size="10.5">Minimal reproduction case</text>
+
+    <rect x="350" y="252" width="274" height="80" rx="12" fill="#0f172a" stroke="#6366f1" stroke-width="1.5"/>
+    <text x="487" y="280" fill="#a5b4fc" font-size="13" font-weight="700">2 · SURGICAL PATCH</text>
+    <text x="487" y="303" fill="#e2e8f0" font-size="12">$code-engineering</text>
+    <text x="487" y="320" fill="#64748b" font-size="10.5">Root cause fix, zero bloat</text>
+
+    <rect x="660" y="252" width="274" height="80" rx="12" fill="#0f172a" stroke="#22d3ee" stroke-width="1.5"/>
+    <text x="797" y="280" fill="#67e8f9" font-size="13" font-weight="700">3 · LOCK REGRESSION</text>
+    <text x="797" y="303" fill="#e2e8f0" font-size="12">$testing-comprehensive</text>
+    <text x="797" y="320" fill="#64748b" font-size="10.5">Unit + integration proof</text>
+
+    <rect x="970" y="252" width="270" height="80" rx="12" fill="#022c22" stroke="#10b981" stroke-width="1.8"/>
+    <text x="1105" y="280" fill="#34d399" font-size="13" font-weight="700">4 · CI GATE &amp; DOCS</text>
+    <text x="1105" y="303" fill="#ecfdf5" font-size="12">$documentation + validate</text>
+    <text x="1105" y="320" fill="#a7f3d0" font-size="10.5">PASS: 0 errors, clean diff</text>
+  </g>
+</svg>

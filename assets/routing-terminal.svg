@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 450" width="100%" role="img" aria-labelledby="rt-title">
+  <title id="rt-title">Kaido Skill Routing Engine: Outcome to Proof</title>
+  <defs>
+    <linearGradient id="rtBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060911"/>
+      <stop offset="55%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#080d18"/>
+    </linearGradient>
+    <pattern id="rtGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.6" stroke-opacity="0.45"/>
+      <circle cx="0" cy="0" r="0.9" fill="#334155" opacity="0.6"/>
+    </pattern>
+    <linearGradient id="beamCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <filter id="glowSoft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <path id="trackMain" d="M 315 215 L 352 215 M 628 215 L 665 215 M 942 215 L 979 215"/>
+    <path id="fullSignalPath" d="M 100 378 L 1220 378"/>
+  </defs>
+
+  <rect width="1320" height="450" rx="22" fill="url(#rtBg)" stroke="#1e293b" stroke-width="1.5"/>
+  <rect width="1320" height="450" rx="22" fill="url(#rtGrid)"/>
+
+  <!-- Top Ambient Glow -->
+  <ellipse cx="660" cy="20" rx="460" ry="70" fill="#10b981" opacity="0.06"/>
+  <ellipse cx="260" cy="400" rx="280" ry="80" fill="#6366f1" opacity="0.07"/>
+
+  <!-- Window Chrome Header -->
+  <rect x="20" y="18" width="1280" height="44" rx="12" fill="#0f172a" fill-opacity="0.88" stroke="#1e293b"/>
+  <circle cx="46" cy="40" r="5.5" fill="#ef4444" opacity="0.85"/>
+  <circle cx="66" cy="40" r="5.5" fill="#f59e0b" opacity="0.85"/>
+  <circle cx="86" cy="40" r="5.5" fill="#10b981" opacity="0.85"/>
+  <text x="116" y="45" fill="#94a3b8" font-family="Consolas, 'Courier New', monospace" font-size="13.5" font-weight="700">kaido-router v3.9  //  outcome -&gt; single-owner -&gt; support -&gt; proof</text>
+
+  <rect x="1088" y="27" width="194" height="26" rx="13" fill="#064e3b" fill-opacity="0.65" stroke="#10b981" stroke-opacity="0.7"/>
+  <circle cx="1106" cy="40" r="4" fill="#34d399">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="1194" y="44" text-anchor="middle" fill="#a7f3d0" font-family="Consolas, monospace" font-size="12" font-weight="700">19 DOMAINS ACTIVE</text>
+
+  <!-- Animated Connector Beams Between Cards -->
+  <line x1="316" y1="215" x2="360" y2="215" stroke="#22d3ee" stroke-width="2.5" stroke-dasharray="6 5">
+    <animate attributeName="stroke-dashoffset" values="22;0" dur="1.1s" repeatCount="indefinite"/>
+  </line>
+  <line x1="636" y1="215" x2="680" y2="215" stroke="#818cf8" stroke-width="2.5" stroke-dasharray="6 5">
+    <animate attributeName="stroke-dashoffset" values="22;0" dur="1.1s" repeatCount="indefinite"/>
+  </line>
+  <line x1="956" y1="215" x2="1000" y2="215" stroke="#10b981" stroke-width="2.5" stroke-dasharray="6 5">
+    <animate attributeName="stroke-dashoffset" values="22;0" dur="1.1s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- Moving Signal Photons Across Stages -->
+  <circle r="5" cy="215" fill="#22d3ee" filter="url(#glowSoft)">
+    <animate attributeName="cx" values="316;360" dur="1.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="1.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="5" cy="215" fill="#818cf8" filter="url(#glowSoft)">
+    <animate attributeName="cx" values="636;680" dur="1.2s" begin="0.35s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="1.2s" begin="0.35s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="5" cy="215" fill="#34d399" filter="url(#glowSoft)">
+    <animate attributeName="cx" values="956;1000" dur="1.2s" begin="0.7s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="1.2s" begin="0.7s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Stage 01: OUTCOME -->
+  <g>
+    <rect x="24" y="88" width="292" height="254" rx="16" fill="#0f172a" fill-opacity="0.92" stroke="#0891b2" stroke-width="1.5"/>
+    <rect x="24" y="88" width="292" height="6" rx="3" fill="#22d3ee"/>
+    <rect x="44" y="110" width="94" height="24" rx="12" fill="#083344" stroke="#22d3ee" stroke-opacity="0.6"/>
+    <text x="91" y="126" text-anchor="middle" fill="#67e8f9" font-family="Consolas, monospace" font-size="11.5" font-weight="700">01  OUTCOME</text>
+    <text x="44" y="164" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700">Frame Goal &amp; Limits</text>
+    <text x="44" y="190" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">Start from what must hold true,</text>
+    <text x="44" y="209" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">not from guessing a tool name.</text>
+    <rect x="44" y="232" width="252" height="88" rx="10" fill="#060911" stroke="#1e293b"/>
+    <text x="58" y="255" fill="#22d3ee" font-family="Consolas, monospace" font-size="12" font-weight="700">INPUT PROMPT</text>
+    <text x="58" y="277" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12">"Fix checkout race condition,</text>
+    <text x="58" y="295" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12">isolate root cause &amp; lock test"</text>
+  </g>
+
+  <!-- Stage 02: PRIMARY OWNER -->
+  <g>
+    <rect x="360" y="88" width="276" height="254" rx="16" fill="#0f172a" fill-opacity="0.92" stroke="#6366f1" stroke-width="1.5"/>
+    <rect x="360" y="88" width="276" height="6" rx="3" fill="#6366f1"/>
+    <rect x="380" y="110" width="148" height="24" rx="12" fill="#1e1b4b" stroke="#818cf8" stroke-opacity="0.7"/>
+    <text x="454" y="126" text-anchor="middle" fill="#c7d2fe" font-family="Consolas, monospace" font-size="11.5" font-weight="700">02  PRIMARY OWNER</text>
+    <text x="380" y="164" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700">Single Skill Lead</text>
+    <text x="380" y="190" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">Pick one accountable skill</text>
+    <text x="380" y="209" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">contract with explicit boundaries.</text>
+    <rect x="380" y="232" width="236" height="88" rx="10" fill="#060911" stroke="#312e81"/>
+    <text x="394" y="255" fill="#a5b4fc" font-family="Consolas, monospace" font-size="12" font-weight="700">MATCHED ROUTE</text>
+    <text x="394" y="280" fill="#34d399" font-family="Consolas, monospace" font-size="14" font-weight="700">$repair-stability</text>
+    <text x="394" y="302" fill="#94a3b8" font-family="Consolas, monospace" font-size="11.5">Owner of triage &amp; root cause</text>
+  </g>
+
+  <!-- Stage 03: SUPPORT CHAIN -->
+  <g>
+    <rect x="680" y="88" width="276" height="254" rx="16" fill="#0f172a" fill-opacity="0.92" stroke="#a855f7" stroke-width="1.5"/>
+    <rect x="680" y="88" width="276" height="6" rx="3" fill="#a855f7"/>
+    <rect x="700" y="110" width="148" height="24" rx="12" fill="#2e1065" stroke="#c084fc" stroke-opacity="0.7"/>
+    <text x="774" y="126" text-anchor="middle" fill="#e9d5ff" font-family="Consolas, monospace" font-size="11.5" font-weight="700">03  COMPOSE PATH</text>
+    <text x="700" y="164" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700">Minimum Chain Only</text>
+    <text x="700" y="190" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">Add specialists strictly to close</text>
+    <text x="700" y="209" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">architectural or safety gaps.</text>
+    <rect x="700" y="232" width="236" height="88" rx="10" fill="#060911" stroke="#581c87"/>
+    <text x="714" y="255" fill="#d8b4fe" font-family="Consolas, monospace" font-size="12" font-weight="700">COMPOSITE HANDOFF</text>
+    <text x="714" y="278" fill="#e2e8f0" font-family="Consolas, monospace" font-size="12.5">+ $code-engineering</text>
+    <text x="714" y="299" fill="#e2e8f0" font-family="Consolas, monospace" font-size="12.5">+ $testing-comprehensive</text>
+  </g>
+
+  <!-- Stage 04: PROOF OF DONE -->
+  <g>
+    <rect x="1000" y="88" width="296" height="254" rx="16" fill="#0f172a" fill-opacity="0.92" stroke="#10b981" stroke-width="1.5"/>
+    <rect x="1000" y="88" width="296" height="6" rx="3" fill="#10b981"/>
+    <rect x="1020" y="110" width="148" height="24" rx="12" fill="#022c22" stroke="#34d399" stroke-opacity="0.8"/>
+    <text x="1094" y="126" text-anchor="middle" fill="#6ee7b7" font-family="Consolas, monospace" font-size="11.5" font-weight="700">04  PROOF OF DONE</text>
+    <text x="1020" y="164" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700">Verified Handoff</text>
+    <text x="1020" y="190" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">No completion claim without fresh</text>
+    <text x="1020" y="209" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">test evidence, diff &amp; residual risk.</text>
+    <rect x="1020" y="232" width="256" height="88" rx="10" fill="#021f17" stroke="#059669"/>
+    <text x="1034" y="255" fill="#34d399" font-family="Consolas, monospace" font-size="12" font-weight="700">EXECUTION GATE</text>
+    <text x="1034" y="278" fill="#ecfdf5" font-family="Consolas, monospace" font-size="12.5">[PASS] Regression locked</text>
+    <text x="1034" y="299" fill="#a7f3d0" font-family="Consolas, monospace" font-size="12">[PASS] validate_skills: 0 err</text>
+  </g>
+
+  <!-- Live Command Footer Strip -->
+  <rect x="24" y="366" width="1272" height="58" rx="12" fill="#090f1d" stroke="#1e293b"/>
+  <rect x="40" y="381" width="110" height="28" rx="6" fill="#064e3b" stroke="#10b981"/>
+  <text x="95" y="399" text-anchor="middle" fill="#34d399" font-family="Consolas, monospace" font-size="12" font-weight="700">RULE OF THUMB</text>
+  <text x="168" y="400" fill="#cbd5e1" font-family="Consolas, monospace" font-size="13.5">One clear primary skill beats an unowned prompt chain — compose strictly for verified risk.</text>
+  <rect x="1150" y="381" width="128" height="28" rx="6" fill="#022c22" stroke="#10b981" stroke-opacity="0.7"/>
+  <text x="1214" y="399" text-anchor="middle" fill="#6ee7b7" font-family="Consolas, monospace" font-size="12" font-weight="700">STATUS: READY</text>
+</svg>
